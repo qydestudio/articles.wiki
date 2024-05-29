@@ -39,7 +39,7 @@ Writing in a certain style can help you create the desired image.
 - `a bedroom interior, 3d, cg, octane, render`
 <img src="https://github.com/qydestudio/articles/assets/171066038/856e6b01-7049-4d9e-94df-6da6980d19aa" alt="image" width="500" height="auto">
 
-## Describe the camera's position in the image
+## Describe camera position in the image
 Correctly specifying the camera's characteristics in the image allows you to obtain the desired angle.  
 
 **Keyword examples:**
